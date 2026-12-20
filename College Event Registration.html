@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Event Registration</title>
+</head>
+<body>
+
+    <header>
+        <h1>College Tech Fest 2026</h1>
+        <p>Register and showcase your technical skills!</p>
+    </header>
+
+    <hr>
+
+    <h2>Event Schedule</h2>
+
+    <table border="1">
+        <tr>
+            <th>Event</th>
+            <th>Time</th>
+            <th>Venue</th>
+        </tr>
+        <tr>
+            <td>Coding Challenge</td>
+            <td>10:00 AM</td>
+            <td>Computer Lab</td>
+        </tr>
+        <tr>
+            <td>Technical Quiz</td>
+            <td>12:00 PM</td>
+            <td>Seminar Hall</td>
+        </tr>
+        <tr>
+            <td>Project Expo</td>
+            <td>2:00 PM</td>
+            <td>Auditorium</td>
+        </tr>
+    </table>
+
+    <h2>Registration Form</h2>
+
+    <form>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+
+        <label for="department">Department:</label>
+        <select id="department" name="department">
+            <option value="CSE">CSE</option>
+            <option value="IT">IT</option>
+            <option value="AIML">AI & ML</option>
+            <option value="ECE">ECE</option>
+        </select>
+        <br><br>
+
+        <p>Select Events:</p>
+
+        <input type="checkbox" id="coding" name="event" value="coding">
+        <label for="coding">Coding Challenge</label>
+        <br>
+
+        <input type="checkbox" id="quiz" name="event" value="quiz">
+        <label for="quiz">Technical Quiz</label>
+        <br>
+
+        <input type="checkbox" id="expo" name="event" value="expo">
+        <label for="expo">Project Expo</label>
+
+        <p>Participation Type:</p>
+
+        <input type="radio" id="individual" name="type" value="individual" required>
+        <label for="individual">Individual</label>
+
+        <input type="radio" id="team" name="type" value="team">
+        <label for="team">Team</label>
+        <br><br>
+
+        <label for="comments">Additional Comments:</label>
+        <br>
+        <textarea id="comments" name="comments" rows="4" cols="30"></textarea>
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 College Tech Fest</p>
+    </footer>
+
+</body>
+</html>
